@@ -6,13 +6,8 @@ const treninzi = [
   { id: 5, naziv: "HIIT", kategorija: "Kardio", trener: "Marko Jovanović", dan: "Petak", vreme: "18:30", trajanje: 40, cena: 1000, mesta: 15 },
   { id: 6, naziv: "Power joga", kategorija: "Joga", trener: "Ana Petrović", dan: "Subota", vreme: "10:00", trajanje: 60, cena: 900, mesta: 12 },
   { id: 7, naziv: "Funkcionalni trening", kategorija: "Snaga", trener: "Jelena Ilić", dan: "Ponedeljak", vreme: "20:00", trajanje: 55, cena: 1000, mesta: 12 },
-  { id: 8, naziv: "Boks za početnike", kategorija: "Borilačke veštine", trener: "Nikola Stanković", dan: "Subota", vreme: "12:00", trajanje: 60, cena: 1100, mesta: 10 }
+  { id: 8, naziv: "Boks za početnike", kategorija: "Borilačke veštine", trener: "Nikola Stanković", dan: "Subota", vreme: "12:00", trajanje: 60, cena: 1100, mesta: 10 },
+ { id: 8, naziv: "TEST TEST TEST ", kategorija: "Borilačke veštine", trener: "Nikola Stanković", dan: "Subota", vreme: "12:00", trajanje: 60, cena: 1100, mesta: 10 }
 ];
 
-
- //{ id: 1, naziv: "Joga za početnike", kategorija: "Joga", 
- // trener: "Ana Petrović", dan: "Ponedeljak", vreme: "18:00", 
- // trajanje: 60, cena: 800, mesta: 12 },
-
- //console.table(treninzi)
  console.log(treninzi)
